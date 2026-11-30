@@ -1,0 +1,7 @@
+patient_id,name,age,disease,doctor
+P101,Rahul Sharma,45,Diabetes,Dr. Mehta
+P102,Sneha Patil,32,Fever,Dr. Kulkarni
+P103,Amit Deshmukh,58,Hypertension,Dr. Joshi
+P104,Priya Nair,27,Migraine,Dr. Rao
+P105,Om Kutwal,19,Viral Infection,Dr. Mehta
+P106,Kavita More,64,Arthritis,Dr. Kulkarni
